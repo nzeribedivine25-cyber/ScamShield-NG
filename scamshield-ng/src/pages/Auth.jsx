@@ -43,7 +43,7 @@ export default function Auth({ navigate, login }) {
       </nav>
 
       <div style={{ flex:1, display:"flex", alignItems:"center", justifyContent:"center", padding:"40px 20px", position:"relative", zIndex:1 }}>
-        <div style={{
+        <div className="auth-card" style={{
           width:"100%", maxWidth:"430px",
           background:"linear-gradient(135deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02))",
           border:"1px solid rgba(255,255,255,0.1)", borderRadius:"24px", padding:"40px",

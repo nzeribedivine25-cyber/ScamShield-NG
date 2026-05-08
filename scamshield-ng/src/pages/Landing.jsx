@@ -102,7 +102,7 @@ export default function Landing({ navigate }) {
         </nav>
 
         {/* ── HERO ── */}
-        <section style={{ padding:"110px 48px 90px", textAlign:"center", maxWidth:"920px", margin:"0 auto" }}>
+        <section className="hero-section" style={{ padding:"110px 48px 90px", textAlign:"center", maxWidth:"920px", margin:"0 auto" }}>
           <div style={{
             display:"inline-flex", alignItems:"center", gap:"8px",
             background:"rgba(0,255,136,0.08)", border:"1px solid rgba(0,255,136,0.25)",
@@ -114,7 +114,7 @@ export default function Landing({ navigate }) {
             POWERED BY NIBSS · INTERPOL · UNODC DATA
           </div>
 
-          <h1 style={{
+          <h1 className="hero-title" style={{
             fontFamily:"'Orbitron',sans-serif",
             fontSize:"clamp(2.2rem,6vw,3.8rem)", fontWeight:900,
             lineHeight:1.1, marginBottom:"26px",
@@ -129,7 +129,7 @@ export default function Landing({ navigate }) {
             <span style={{ color:"#e2e8f0" }}>From Digital Scams</span>
           </h1>
 
-          <p style={{
+          <p className="hero-subtitle" style={{
             fontSize:"1.08rem", color:"rgba(255,255,255,0.52)", lineHeight:1.85,
             maxWidth:"580px", margin:"0 auto 44px",
             animation:"fadeUp 0.8s ease 0.3s both",
@@ -139,7 +139,7 @@ export default function Landing({ navigate }) {
             before you become a victim.
           </p>
 
-          <div style={{ display:"flex", gap:"14px", justifyContent:"center", flexWrap:"wrap", animation:"fadeUp 0.8s ease 0.45s both" }}>
+          <div className="hero-buttons" style={{ display:"flex", gap:"14px", justifyContent:"center", flexWrap:"wrap", animation:"fadeUp 0.8s ease 0.45s both" }}>
             <button onClick={() => navigate("auth")} style={{
               padding:"17px 40px",
               background:"linear-gradient(135deg,#00ff88,#00ccff)",
@@ -157,7 +157,7 @@ export default function Landing({ navigate }) {
             }}>View Pricing</button>
           </div>
 
-          <div style={{ marginTop:"44px", display:"flex", justifyContent:"center", gap:"28px", flexWrap:"wrap", animation:"fadeUp 0.8s ease 0.6s both" }}>
+          <div className="hero-badges" style={{ marginTop:"44px", display:"flex", justifyContent:"center", gap:"28px", flexWrap:"wrap", animation:"fadeUp 0.8s ease 0.6s both" }}>
             {["NIBSS Verified","INTERPOL Intelligence","UNODC Research","MITRE ATT&CK"].map(b => (
               <div key={b} style={{ display:"flex", alignItems:"center", gap:"7px", color:"rgba(255,255,255,0.28)", fontSize:"0.77rem", fontFamily:"'JetBrains Mono',monospace" }}>
                 <span style={{ color:"#00ff88" }}>✓</span>{b}
@@ -172,7 +172,7 @@ export default function Landing({ navigate }) {
           background:"rgba(0,255,136,0.03)",
           borderTop:"1px solid rgba(0,255,136,0.1)", borderBottom:"1px solid rgba(0,255,136,0.1)",
         }}>
-          <div style={{ maxWidth:"1000px", margin:"0 auto", display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(200px,1fr))", gap:"36px", textAlign:"center" }}>
+          <div className="stats-grid" style={{ maxWidth:"1000px", margin:"0 auto", display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(200px,1fr))", gap:"36px", textAlign:"center" }}>
             {[
               { v:"₦1.1T", l:"Lost to cybercrime 2017–2023", c:"#ff2d55", s:"UNODC 2025" },
               { v:"62,901", l:"Social engineering cases 2023", c:"#ffd60a", s:"NIBSS 2023" },
@@ -193,12 +193,12 @@ export default function Landing({ navigate }) {
         </section>
 
         {/* ── HOW IT WORKS ── */}
-        <section style={{ padding:"96px 48px", maxWidth:"1040px", margin:"0 auto" }}>
+        <section className="section-pad" style={{ padding:"96px 48px", maxWidth:"1040px", margin:"0 auto" }}>
           <div style={{ textAlign:"center", marginBottom:"60px" }}>
             <div style={{ fontFamily:"'JetBrains Mono',monospace", fontSize:"0.7rem", color:"#00ff88", letterSpacing:"3px", marginBottom:"12px" }}>◈ HOW IT WORKS</div>
-            <h2 style={{ fontFamily:"'Orbitron',sans-serif", fontSize:"clamp(1.5rem,4vw,2.2rem)", fontWeight:700, color:"#e2e8f0" }}>Detect Scams in 3 Steps</h2>
+            <h2 className="section-title" style={{ fontFamily:"'Orbitron',sans-serif", fontSize:"clamp(1.5rem,4vw,2.2rem)", fontWeight:700, color:"#e2e8f0" }}>Detect Scams in 3 Steps</h2>
           </div>
-          <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))", gap:"22px" }}>
+          <div className="how-it-works-grid" style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))", gap:"22px" }}>
             {[
               { n:"01", icon:"📋", t:"Paste the Message", d:"Copy any suspicious SMS, WhatsApp message, or email you received and paste it into ScamShield NG.", c:"#00ff88" },
               { n:"02", icon:"🧠", t:"AI Analyzes It", d:"Our AI cross-references your message against documented Nigerian scam patterns from NIBSS, INTERPOL, and UNODC data.", c:"#00ccff" },
@@ -219,13 +219,13 @@ export default function Landing({ navigate }) {
         </section>
 
         {/* ── FEATURES ── */}
-        <section style={{ padding:"80px 48px", background:"rgba(255,255,255,0.015)", borderTop:"1px solid rgba(255,255,255,0.06)", borderBottom:"1px solid rgba(255,255,255,0.06)" }}>
+        <section className="section-pad" style={{ padding:"80px 48px", background:"rgba(255,255,255,0.015)", borderTop:"1px solid rgba(255,255,255,0.06)", borderBottom:"1px solid rgba(255,255,255,0.06)" }}>
           <div style={{ maxWidth:"1040px", margin:"0 auto" }}>
             <div style={{ textAlign:"center", marginBottom:"56px" }}>
               <div style={{ fontFamily:"'JetBrains Mono',monospace", fontSize:"0.7rem", color:"#00ccff", letterSpacing:"3px", marginBottom:"12px" }}>◈ FEATURES</div>
               <h2 style={{ fontFamily:"'Orbitron',sans-serif", fontSize:"clamp(1.5rem,4vw,2.2rem)", fontWeight:700, color:"#e2e8f0" }}>Built for Nigeria's Threat Landscape</h2>
             </div>
-            <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(290px,1fr))", gap:"16px" }}>
+            <div className="features-grid" style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(290px,1fr))", gap:"16px" }}>
               {[
                 { icon:"🧠", t:"AI-Powered Detection", d:"Gemini AI trained on real Nigerian scam patterns detects threats other tools miss.", c:"#00ff88" },
                 { icon:"🇳🇬", t:"Nigerian Threat Database", d:"Built on NIBSS, INTERPOL, and UNODC data — specific to how scammers target Nigerians.", c:"#00ccff" },
@@ -253,7 +253,7 @@ export default function Landing({ navigate }) {
             <div style={{ fontFamily:"'JetBrains Mono',monospace", fontSize:"0.7rem", color:"#ffd60a", letterSpacing:"3px", marginBottom:"12px" }}>◈ TESTIMONIALS</div>
             <h2 style={{ fontFamily:"'Orbitron',sans-serif", fontSize:"clamp(1.5rem,4vw,2.2rem)", fontWeight:700, color:"#e2e8f0" }}>Trusted Across Nigeria</h2>
           </div>
-          <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))", gap:"20px" }}>
+          <div className="testimonials-grid" style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))", gap:"20px" }}>
             {[
               { name:"Chioma O.", loc:"Lagos", role:"Bank Customer", text:"My mother received a fake GTBank alert. I pasted it into ScamShield NG and it flagged it SCAM at 97% confidence. Saved her ₦80,000.", avatar:"👩🏾", c:"#00ff88" },
               { name:"Emeka N.", loc:"Abuja", role:"Parent", text:"My son was about to send his JAMB logins to a scammer. ScamShield detected it as JAMB/WAEC Scam instantly. Every Nigerian student needs this.", avatar:"👨🏿", c:"#00ccff" },
@@ -290,8 +290,8 @@ export default function Landing({ navigate }) {
             <p style={{ color:"rgba(255,255,255,0.48)", fontSize:"1rem", lineHeight:1.75, marginBottom:"38px" }}>
               Join Nigerians using ScamShield NG to detect and avoid digital scams. Free to start — no card required.
             </p>
-            <div style={{ display:"flex", gap:"14px", justifyContent:"center", flexWrap:"wrap" }}>
-              <button onClick={() => navigate("auth")} style={{
+            <div className="cta-buttons" style={{ display:"flex", gap:"14px", justifyContent:"center", flexWrap:"wrap" }}>
+             <button onClick={() => navigate("auth")} style={{
                 padding:"18px 44px",
                 background:"linear-gradient(135deg,#00ff88,#00ccff)",
                 border:"none", borderRadius:"13px", color:"#000",
@@ -312,9 +312,9 @@ export default function Landing({ navigate }) {
         {/* ── FOOTER ── */}
         <footer style={{ padding:"52px 48px 30px", borderTop:"1px solid rgba(255,255,255,0.06)" }}>
           <div style={{ maxWidth:"1040px", margin:"0 auto" }}>
-            <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(180px,1fr))", gap:"40px", marginBottom:"40px" }}>
+            <div className="footer-grid" style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(180px,1fr))", gap:"40px", marginBottom:"40px" }}>
               <div>
-                <div style={{ display:"flex", alignItems:"center", gap:"8px", marginBottom:"14px" }}>
+                <div  className="footer-bottom" style={{ display:"flex", alignItems:"center", gap:"8px", marginBottom:"14px" }}>
                   <span style={{ fontSize:"18px" }}>🛡️</span>
                   <span style={{ fontFamily:"'Orbitron',sans-serif", fontWeight:900, fontSize:"0.9rem", background:"linear-gradient(90deg,#00ff88,#00ccff)", WebkitBackgroundClip:"text", WebkitTextFillColor:"transparent" }}>ScamShield NG</span>
                 </div>

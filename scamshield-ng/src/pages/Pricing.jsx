@@ -63,9 +63,9 @@ export default function Pricing({ navigate, user }) {
           </div>
         </div>
 
-        <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(300px,1fr))", gap:"20px", alignItems:"start" }}>
+        <div className="pricing-grid" style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit,minmax(300px,1fr))", gap:"20px", alignItems:"start" }}>
           {plans.map(p => (
-            <div key={p.name} style={{
+            <div className="pricing-featured" key={p.name} style={{
               background:p.featured?"linear-gradient(135deg,rgba(0,204,255,0.1),rgba(0,255,136,0.06))":"rgba(255,255,255,0.03)",
               border:p.featured?`2px solid ${p.color}50`:"1px solid rgba(255,255,255,0.08)",
               borderRadius:"20px", padding:"32px", position:"relative",
@@ -120,7 +120,7 @@ export default function Pricing({ navigate, user }) {
             { q:"Can banks and fintechs use ScamShield NG?", a:"Yes — our Enterprise plan includes API integration suitable for financial institutions, telecoms, and government agencies like EFCC and CBN." },
             { q:"How accurate is the AI detection?", a:"Our AI is trained on NIBSS, INTERPOL, and UNODC verified data. In testing, it correctly identified 9/9 community-sourced real Nigerian scam messages." },
           ].map(item => (
-            <div key={item.q} style={{ background:"rgba(255,255,255,0.03)", border:"1px solid rgba(255,255,255,0.07)", borderRadius:"12px", padding:"20px 22px", marginBottom:"12px" }}>
+            <div className="faq-item" key={item.q} style={{ background:"rgba(255,255,255,0.03)", border:"1px solid rgba(255,255,255,0.07)", borderRadius:"12px", padding:"20px 22px", marginBottom:"12px" }}>
               <div style={{ fontWeight:600, color:"#e2e8f0", marginBottom:"8px", fontSize:"0.92rem" }}>{item.q}</div>
               <div style={{ color:"rgba(255,255,255,0.43)", fontSize:"0.87rem", lineHeight:1.75 }}>{item.a}</div>
             </div>

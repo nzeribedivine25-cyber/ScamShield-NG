@@ -1,0 +1,289 @@
+/* ============================================
+   SCAMSHIELD NG — RESPONSIVE STYLES
+   Handles all screen sizes cleanly
+   Mobile First: 320px → Tablet: 768px → Desktop: 1024px+
+   ============================================ */
+
+/* ── GLOBAL RESETS ── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ── HAMBURGER HIDDEN ON DESKTOP ── */
+#hamburger {
+  display: none;
+}
+
+#mobile-menu {
+  display: none;
+}
+
+/* ============================================
+   TABLET — 768px and below
+   ============================================ */
+@media (max-width: 768px) {
+
+  /* ── NAVBAR ── */
+  #desktop-links {
+    display: none !important;
+  }
+
+  #desktop-buttons {
+    display: none !important;
+  }
+
+  #hamburger {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* ── MOBILE MENU OPEN STATE ── */
+  #mobile-menu.open {
+    display: flex !important;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    padding: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    background: rgba(2, 5, 8, 0.98);
+    backdrop-filter: blur(20px);
+  }
+
+  /* ── HERO SECTION ── */
+  .hero-section {
+    padding: 70px 20px 60px !important;
+  }
+
+  .hero-title {
+    font-size: clamp(1.8rem, 7vw, 2.8rem) !important;
+  }
+
+  .hero-subtitle {
+    font-size: 0.92rem !important;
+  }
+
+  .hero-buttons {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+  }
+
+  .hero-buttons button {
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .hero-badges {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 12px !important;
+  }
+
+  /* ── STATS GRID ── */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 20px !important;
+    padding: 40px 20px !important;
+  }
+
+  /* ── HOW IT WORKS ── */
+  .how-it-works-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  /* ── FEATURES GRID ── */
+  .features-grid {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+
+  /* ── TESTIMONIALS GRID ── */
+  .testimonials-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  /* ── FOOTER GRID ── */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 28px !important;
+  }
+
+  /* ── FOOTER BOTTOM ── */
+  .footer-bottom {
+    flex-direction: column !important;
+    text-align: center !important;
+    gap: 8px !important;
+  }
+
+  /* ── SECTION PADDING ── */
+  .section-pad {
+    padding: 60px 20px !important;
+  }
+
+  /* ── SECTION TITLES ── */
+  .section-title {
+    font-size: clamp(1.3rem, 5vw, 1.8rem) !important;
+  }
+
+  /* ── CTA SECTION ── */
+  .cta-buttons {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .cta-buttons button {
+    width: 100% !important;
+  }
+
+  /* ── PRICING GRID ── */
+  .pricing-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+
+  .pricing-featured {
+    transform: scale(1) !important;
+  }
+
+  /* ── PRICING BILLING TOGGLE ── */
+  .billing-toggle {
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+
+  /* ── AUTH CARD ── */
+  .auth-card {
+    padding: 28px 20px !important;
+    margin: 0 16px !important;
+  }
+
+  /* ── DASHBOARD HEADER ── */
+  .dashboard-header {
+    padding: 24px 0 28px !important;
+  }
+
+  .dashboard-stats {
+    gap: 8px !important;
+  }
+
+  .dashboard-stats > div {
+    padding: 8px 12px !important;
+  }
+
+  /* ── RESULT DETAIL GRID ── */
+  .result-category-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* ── TABS ── */
+  .tab-bar button {
+    font-size: 0.78rem !important;
+    padding: 10px 6px !important;
+  }
+
+  /* ── ABOUT CLASSIFICATION GRID ── */
+  .classification-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* ── NAV PADDING ── */
+  nav {
+    padding: 0 16px !important;
+  }
+}
+
+/* ============================================
+   SMALL MOBILE — 480px and below
+   ============================================ */
+@media (max-width: 480px) {
+
+  /* ── STATS GRID — single column on tiny screens ── */
+  .stats-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* ── FOOTER — single column ── */
+  .footer-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* ── HERO BADGE ── */
+  .hero-badge {
+    font-size: 0.6rem !important;
+    padding: 5px 12px !important;
+  }
+
+  /* ── LOGO TEXT ── */
+  .logo-text {
+    font-size: 0.85rem !important;
+  }
+
+  /* ── DASHBOARD STATS ── */
+  .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr) !important;
+    display: grid !important;
+  }
+
+  /* ── RESULT VERDICT TEXT ── */
+  .verdict-text {
+    font-size: 1.6rem !important;
+    letter-spacing: 3px !important;
+  }
+
+  /* ── CONFIDENCE BAR ── */
+  .confidence-bar {
+    max-width: 100% !important;
+  }
+
+  /* ── PRICING CARD PADDING ── */
+  .pricing-card {
+    padding: 24px 18px !important;
+  }
+
+  /* ── FAQ ITEMS ── */
+  .faq-item {
+    padding: 16px !important;
+  }
+
+  /* ── TERMINAL INPUT ── */
+  .terminal-textarea {
+    font-size: 0.82rem !important;
+    padding: 14px !important;
+  }
+}
+
+/* ============================================
+   LARGE DESKTOP — 1200px and above
+   ============================================ */
+@media (min-width: 1200px) {
+
+  .features-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
+  .how-it-works-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
+  .pricing-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+}

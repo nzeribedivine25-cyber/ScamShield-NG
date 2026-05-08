@@ -156,7 +156,7 @@ export default function Dashboard({ navigate, user, logout }) {
       <div style={{ position:"relative", zIndex:1, maxWidth:"820px", margin:"0 auto", padding:"32px 20px 80px" }}>
 
         {/* Header */}
-        <div style={{ textAlign:"center", padding:"32px 0 36px", animation:"fadeUp 0.7s ease" }}>
+        <div className="dashboard-header" style={{ textAlign:"center", padding:"32px 0 36px", animation:"fadeUp 0.7s ease" }}>
           <div style={{ display:"flex", alignItems:"center", justifyContent:"center", gap:"14px", marginBottom:"12px" }}>
             <div style={{ width:"50px", height:"50px", borderRadius:"14px", background:"linear-gradient(135deg,#00ff88,#00b0ff)", display:"flex", alignItems:"center", justifyContent:"center", fontSize:"23px", animation:"glow 3s ease infinite" }}>🛡️</div>
             <h1 style={{ fontFamily:"'Orbitron',sans-serif", fontSize:"clamp(1.7rem,4vw,2.6rem)", fontWeight:900, background:"linear-gradient(90deg,#00ff88 0%,#00ccff 40%,#7c3aed 100%)", backgroundSize:"200% auto", WebkitBackgroundClip:"text", WebkitTextFillColor:"transparent", animation:"shimmer 4s linear infinite", letterSpacing:"1px", lineHeight:1 }}>ScamShield NG</h1>
@@ -164,7 +164,7 @@ export default function Dashboard({ navigate, user, logout }) {
           <p style={{ fontFamily:"'JetBrains Mono',monospace", fontSize:"0.78rem", color:"rgba(255,255,255,0.3)", letterSpacing:"2.5px", textTransform:"uppercase" }}>AI-Powered Scam Detection for Nigerians</p>
 
           {stats.total > 0 && (
-            <div style={{ display:"flex", justifyContent:"center", gap:"12px", marginTop:"24px", flexWrap:"wrap" }}>
+            <div className="dashboard-stats" style={{ display:"flex", justifyContent:"center", gap:"12px", marginTop:"24px", flexWrap:"wrap" }}>
               {[["Analyzed",stats.total,"#00ccff"],["Scams",stats.scams,"#ff2d55"],["Suspicious",stats.suspicious,"#ffd60a"],["Safe",stats.safe,"#00ff88"]].map(([l,v,c]) => (
                 <div key={l} style={{ background:"rgba(255,255,255,0.04)", border:`1px solid ${c}28`, borderRadius:"10px", padding:"10px 18px", textAlign:"center" }}>
                   <div style={{ fontSize:"1.5rem", fontWeight:700, color:c, fontFamily:"'Orbitron',sans-serif" }}>{v}</div>
@@ -176,7 +176,7 @@ export default function Dashboard({ navigate, user, logout }) {
         </div>
 
         {/* Tabs */}
-        <div style={{ display:"flex", gap:"5px", marginBottom:"26px", background:"rgba(255,255,255,0.03)", border:"1px solid rgba(255,255,255,0.07)", borderRadius:"13px", padding:"5px", backdropFilter:"blur(20px)" }}>
+        <div className="tab-bar" style={{ display:"flex", gap:"5px", marginBottom:"26px", background:"rgba(255,255,255,0.03)", border:"1px solid rgba(255,255,255,0.07)", borderRadius:"13px", padding:"5px", backdropFilter:"blur(20px)" }}>
           {[["analyze","⬡ Analyze"],["history",`≡ History${history.length>0?` (${history.length})`:""}`],["about","◈ About"]].map(([id,label]) => (
             <button key={id} onClick={() => setActiveTab(id)} style={{
               flex:1, padding:"11px 8px", border:"none", borderRadius:"9px",
@@ -204,7 +204,7 @@ export default function Dashboard({ navigate, user, logout }) {
                   {["#ff5f57","#febc2e","#28c840"].map(c => <div key={c} style={{ width:"10px", height:"10px", borderRadius:"50%", background:c, opacity:0.8 }} />)}
                   <span style={{ marginLeft:"8px", fontFamily:"'JetBrains Mono',monospace", fontSize:"0.68rem", color:"rgba(255,255,255,0.22)", letterSpacing:"1px" }}>scamshield-ng ~ analyze</span>
                 </div>
-                <textarea rows={7} value={message} onChange={e=>setMessage(e.target.value)}
+                <textarea className="terminal-textarea" rows={7} value={message} onChange={e=>setMessage(e.target.value)}
                   placeholder={`// Paste suspicious message here\n// Examples:\n// "Dear GTBank customer, your BVN has been flagged..."\n// "Congratulations! You won ₦5,000,000..."\n// "Send your JAMB OTP to verify registration..."`}
                   style={{ width:"100%", padding:"20px", background:"transparent", border:"none", color:"#e2e8f0", fontSize:"0.9rem", resize:"vertical", fontFamily:"'JetBrains Mono',monospace", lineHeight:"1.85", outline:"none" }} />
               </div>
@@ -238,8 +238,8 @@ export default function Dashboard({ navigate, user, logout }) {
               <div style={{ marginTop:"22px", background:vg(result.verdict), border:`1px solid ${vc(result.verdict)}40`, borderRadius:"20px", overflow:"hidden", animation:"fadeUp 0.5s ease", boxShadow:`0 0 60px ${vc(result.verdict)}14,0 20px 60px rgba(0,0,0,0.4)` }}>
                 <div style={{ padding:"32px 28px 24px", background:`linear-gradient(135deg,${vc(result.verdict)}14,transparent)`, borderBottom:`1px solid ${vc(result.verdict)}1e`, textAlign:"center" }}>
                   <div style={{ fontSize:"3rem", marginBottom:"12px" }}>{vi(result.verdict)}</div>
-                  <div style={{ fontFamily:"'Orbitron',sans-serif", fontSize:"2.1rem", fontWeight:900, color:vc(result.verdict), letterSpacing:"6px", textShadow:`0 0 32px ${vc(result.verdict)}80`, marginBottom:"16px" }}>{result.verdict}</div>
-                  <div style={{ maxWidth:"260px", margin:"0 auto" }}>
+                  <div className="verdict-text" style={{ fontFamily:"'Orbitron',sans-serif", fontSize:"2.1rem", fontWeight:900, color:vc(result.verdict), letterSpacing:"6px", textShadow:`0 0 32px ${vc(result.verdict)}80`, marginBottom:"16px" }}>{result.verdict}</div>
+                  <div className="confidence-bar" style={{ maxWidth:"260px", margin:"0 auto" }}>
                     <div style={{ display:"flex", justifyContent:"space-between", fontFamily:"'JetBrains Mono',monospace", fontSize:"0.7rem", color:"rgba(255,255,255,0.38)", marginBottom:"7px" }}>
                       <span>CONFIDENCE SCORE</span><span style={{ color:vc(result.verdict), fontWeight:700 }}>{result.confidence}%</span>
                     </div>

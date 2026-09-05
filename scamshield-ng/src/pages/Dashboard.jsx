@@ -351,8 +351,9 @@ export default function Dashboard({ navigate, user, logout }) {
               <div style={{ fontSize:"2rem", marginBottom:"12px" }}>🛡️</div>
               <div style={{ fontFamily:"'Orbitron',sans-serif", fontSize:"0.95rem", fontWeight:700, color:"#00ff88", marginBottom:"8px", letterSpacing:"0.5px" }}>ScamShield NG</div>
               <div style={{ color:"rgba(255,255,255,0.38)", fontSize:"0.82rem", lineHeight:"1.9" }}>
-                Built for SkillLift Cybersecurity Project Showcase 2026<br />
+                Built by DeVine Technologies 2026<br />
                 <span style={{ color:"rgba(255,255,255,0.6)", fontWeight:600 }}>Nzeribe Divine Chidiebube</span><br />
+                <span style={{ color:"rgba(255,255,255,0.6)", fontWeight:600 }}>Arinze Esther Chiwendu</span><br />
                 <span style={{ color:"rgba(255,255,255,0.22)", fontFamily:"'JetBrains Mono',monospace", fontSize:"0.74rem" }}>University of Calabar · DeVine Tech</span>
               </div>
             </div>
